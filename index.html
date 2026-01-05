@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+
+  <title>CRUD|SYST</title>
+</head>
+<body>
+  
+<div class="crud">
+<div class="title">
+  <h2>crud</h2>
+  <p>Product Mangement System</p>
+</div>
+<div class="input">
+  <input type="text" id="productname" placeholder="productName">
+  <div class="price">
+  <input  type="number" onkeyup="getPrice()" id="price" placeholder="price">
+  <input  type="number" onkeyup="getPrice()" id="ads" placeholder="ads">
+  <input  type="number" onkeyup="getPrice()" id="tax"placeholder="taxes">
+  <input  type="number" onkeyup="getPrice()" id="discount" placeholder="discount">
+    <small id="total"> </small>
+  </div>
+    <input type="number" id="count" placeholder="Count">
+      <input type="text" id="Category" placeholder="Category">
+      <button id="create" on>Create</button>
+        
+</div>
+
+
+<div id="delAll">
+</div>
+<table id="tabel">
+
+  <tr>
+ <th>ID</th>
+ <th>NAME PRODUCT</th>
+ <th>price</th>
+ <th>ads</th>
+ <th>tax</th>
+ <th>discount</th>
+ <th>TOTAL PRICE</th>
+ <th>Category</th>
+ <th>Count</th>
+ <th>Delete</th>
+ <th>update</th>
+  </tr>
+<tbody id="body">
+
+</tbody>
+</table>
+</div>
+
+
+
+
+<script src="script.js"></script>
+</body>
+</html>

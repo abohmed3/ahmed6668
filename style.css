@@ -1,0 +1,203 @@
+*{
+  margin: 0;
+  padding:0;
+  box-sizing: border-box;
+}
+body{
+  text-transform: uppercase;
+
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  background-color: rgb(27, 26, 26);
+}
+.crud{
+  width: 80%;
+  margin:0 auto ;
+padding: 2rem;
+
+
+}
+
+.title{
+  text-align: center;
+  color: rgb(255, 255, 255);
+  font-size: 25px;
+}
+
+
+.crud input{
+width: 100%;
+height:50px;
+margin: 0 auto ;
+margin-bottom: 1rem;
+padding: 0.5rem;
+color: rgb(255, 255, 255);
+font-weight: bold;
+outline: none;
+border-style: none;
+border-radius: 5px;
+background-color: rgb(42, 42, 42);
+
+}
+.crud input:hover{
+  transform: scale(1.1);
+  transition: .7s;
+}
+.input{
+  width: 80%;
+
+ margin:3rem auto;
+
+}
+
+.price input{
+  width: 20% ;
+  margin-right: .5rem;
+}
+small{
+  background-color: rgb(230, 24, 24);
+  padding: 1rem;
+  font-weight: bold;
+  color:aliceblue;
+  border-radius: 5px;
+  margin-left: 1%;
+}
+small::before{
+
+  content: "Total :";
+
+
+}
+
+#create{
+
+  width:100%;
+height:50px;
+outline: none;
+border-style: none;
+border-radius: 5px;
+cursor: pointer;
+background-color: rgb(71, 4, 143);
+color: aliceblue;
+font-size:20px;
+font-weight: bold;
+}
+
+#create:hover{
+
+  background-color: rgb(86, 5, 173);
+  letter-spacing: 4px;
+  transition: .6s;
+}
+
+#Search{
+ margin-top: 1rem ;
+}
+.btn button{
+  width :45%;
+  height:50px;
+outline: none;
+border-style: none;
+border-radius: 5px;
+cursor: pointer;
+background-color: rgb(71, 4, 143);
+color: aliceblue;
+font-size:20px;
+font-weight: bold;
+}
+
+.btn{
+  width:80%;
+  margin-left:10% ;
+  margin-right:10% ;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+}
+
+.btn button:hover{
+    background-color: rgb(86, 5, 173);
+  letter-spacing: 4px;
+  transition: .6s;
+}
+
+#tabel{
+  margin-top: 2rem;
+  color:aliceblue;
+
+  width: 80%;
+    margin-right:10% ;
+    margin-left:10% ;
+text-align: center;
+padding: 1rem;
+}
+
+#tabel tr th{
+
+  font-size: 18px;
+  text-align: center;
+
+
+}
+
+#tabel tbody td{
+    padding: 1rem;
+  font-size: 18px;
+color: aliceblue;
+text-align: center;
+}
+
+#tabel tbody td #del{
+      height: 40px;
+    width: 100px;
+    background-color: rgb(230, 24, 24) ;
+    color: aliceblue;
+    font-weight: bold;
+    font-size: 15px;
+  outline: none;
+
+border-style: none;
+border-radius: 5px;
+cursor: pointer;
+text-transform: uppercase;
+}
+
+
+#tabel tbody td #up{
+      height: 40px;
+    width: 100px;
+      background-color: rgb(0, 182, 15) ;
+      color: rgb(255, 255, 255);
+      font-weight:bold; 
+      font-size: 15px;
+  outline: none;
+border-style: none;
+border-radius: 5px;
+cursor: pointer;
+text-transform: uppercase;
+}
+
+#delAll{
+  width: 80%;
+  margin-left: 10%;
+
+}
+
+#delAll button{
+    width:100%;
+height:50px;
+margin:2rem 0;
+outline: none;
+border-style: none;
+border-radius: 5px;
+cursor: pointer;
+background-color: rgb(71, 4, 143);
+color: aliceblue;
+font-size:20px;
+font-weight: bold;
+}
+#delAll button:hover{
+    background-color: rgb(86, 5, 173);
+  letter-spacing: 4px;
+  transition: .6s;
+}
